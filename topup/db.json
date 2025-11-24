@@ -1,5 +1,68 @@
 {
-  "users": [],
-  "topups": [],
-  "plans": []
+  "users": [
+    {
+      "id": "1",
+      "username": "user1",
+      "password": "pass1",
+      "balance": 100000
+    },
+    {
+      "id": "2",
+      "username": "user2",
+      "password": "pass2",
+      "balance": 50000
+    }
+  ],
+  "topups": [
+    {
+      "id": "1",
+      "title": "Pulsa 5k",
+      "price": 5000,
+      "provider": "Telkomsel",
+      "description": "Pulsa reguler 5.000",
+      "stock": 100
+    },
+    {
+      "id": "2",
+      "title": "Pulsa 10k",
+      "price": 10000,
+      "provider": "XL",
+      "description": "Pulsa reguler 10.000",
+      "stock": 80
+    },
+    {
+      "id": "3",
+      "title": "Voucher Game 50k",
+      "price": 50000,
+      "provider": "Google Play",
+      "description": "Voucher game",
+      "stock": 50
+    },
+    {
+      "id": "2276",
+      "title": "Paket Internet",
+      "name": "",
+      "provider": "Indosat",
+      "price": 10000,
+      "description": "",
+      "createdAt": "2025-11-24T18:09:08.253Z"
+    }
+  ],
+  "plans": [
+    {
+      "id": "1",
+      "nama": "Paket Hemat",
+      "harga": 50000
+    },
+    {
+      "id": "2",
+      "nama": "Paket Reguler",
+      "harga": 100000
+    },
+    {
+      "id": "3",
+      "nama": "Paket Premium",
+      "harga": 200000
+    }
+  ]
 }
